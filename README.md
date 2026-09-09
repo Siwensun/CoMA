@@ -4,7 +4,7 @@
 
 > **CoMA: Compositional Human Motion Generation with Multi-modal Agents**
 > 
-> [Shanlin Sun*]([https://siwensun.github.io/]), [Gabriel De Araujo*]([https://gabrie-l.github.io/]), [Jiaqi Xu*]([https://github.com/FufenNan/]), [Shenghan Zhou*]([https://shenghanzhou.github.io/]), [Hanwen Zhang]([https://github.com/zhw123456789/]), [Ziheng Huang]([https://github.com/HuangZiheng-o-O/]), [Chenyu You]([https://chenyuyou.me/]) and [Xiaohui Xie]([https://ics.uci.edu/~xhx/])
+> [Shanlin Sun*]([https://siwensun.github.io/]), [Jiaqi Xu*]([https://github.com/FufenNan/]), [Gabriel De Araujo*]([https://gabrie-l.github.io/]), [Shenghan Zhou*]([https://shenghanzhou.github.io/]), [Hanwen Zhang]([https://github.com/zhw123456789/]), [Ziheng Huang]([https://github.com/HuangZiheng-o-O/]), [Chenyu You]([https://chenyuyou.me/]) and [Xiaohui Xie]([https://ics.uci.edu/~xhx/])
 > 
 > (\* Equal Contribution)
 >
@@ -21,11 +21,3 @@
 ![](./assets/teaser_v2.png "CoMA")
 
 ## 📰 News
-
-## 📝 TODO List
-
-- \[ \] Release CoMA full implementation.
-- \[ \] Release MVC training code.
-- \[ \] Release SPAM training code.
-- \[ \] Release MVC inference code and checkpoints.
-- \[ \] Release SPAM inference code and checkpoints.
